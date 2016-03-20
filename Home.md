@@ -7,7 +7,7 @@ En mi App que lo desarrollé con Cocos 2D Objective-C versión 3.4.9 en Xcode ve
 2.	Lo descomprimes en una carpeta que te recuerdes, en la Versión 3.4.9 de Cocos 2D se debe usar la versión 64 bits del SDK de TAPPX
 3.	Debes configurar tu “Info.plist” con lo siguiente:
 
- 
+ ![Cambio en Info.plist](www.rilaxapp.com/doc/3_TAPPX_RiLAXapp.png)
 
 4.	Debes deshabilitar Bitcode (dejar en “NO”), esto porque se debe integrar el Google Mobile Ads SDK, para ello debes ir a:
 
