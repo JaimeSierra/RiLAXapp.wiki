@@ -86,26 +86,26 @@ d- Con lo anterior y asegurándote que Xcode reconoce los códigos continuaremos
 
 e- Agrega las siguientes funciones en el archivo NombreFile.m:
 
-`#pragma mark - TAPPX
+`#pragma mark - TAPPX`
 
--(void)initInterstitialTappx
-{
-    self.interstitial = [[TAPPXInterstitial alloc] createInterstitial:self];
-}
+`-(void)initInterstitialTappx`
+`{`
+    `self.interstitial = [[TAPPXInterstitial alloc] createInterstitial:self];`
+`}`
 
-- (UIViewController*)presentViewController{return [[UIApplication sharedApplication].keyWindow rootViewController];}
+`- (UIViewController*)presentViewController{return [[UIApplication sharedApplication].keyWindow rootViewController];}`
 
-- (void)tappxInterstitialDidReceiveAd:(TAPPXInterstitialView *)ad
-{
-    NSLog(@"TAPPX INTERSTITIAL: onLoad");
-    [self.interstitial interstitialShow:self.interstitial delegate:self];
-}
+`- (void)tappxInterstitialDidReceiveAd:(TAPPXInterstitialView *)ad`
+`{`
+    `NSLog(@"TAPPX INTERSTITIAL: onLoad");`
+    `[self.interstitial interstitialShow:self.interstitial delegate:self];`
+`}`
 
-- (void)tappxInterstitial:(TAPPXInterstitialView *)view didFailToReceiveAdWithError:(TAPPXRequestError *)error
-{
-    NSLog(@"TAPPX INTERSTITIAL: Error");
-}
-`
+`- (void)tappxInterstitial:(TAPPXInterstitialView *)view didFailToReceiveAdWithError:(TAPPXRequestError *)error`
+`{`
+    `NSLog(@"TAPPX INTERSTITIAL: Error");`
+`}`
+
 
 6- Para terminar, para llamar el Interstitial en la Clase, se usa:
 
@@ -113,7 +113,8 @@ e- Agrega las siguientes funciones en el archivo NombreFile.m:
 
 7- El código anterior lo puedes usar dentro de **- (instancetype)init** o dentro de una función que de forma aleatoria elija entre TAPPX y otro Ad que quieras para insertar en función de salida de la Scene o Dialogo, en mi caso uso la siguiente función para realizar esto:
 
-`-(void)elegirAdDeDosInterstitial
+`
+-(void)elegirAdDeDosInterstitial
 {
     int adAleatorio = arc4random_uniform(2);
     
