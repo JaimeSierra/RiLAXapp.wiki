@@ -2,6 +2,18 @@
 
 En mi App llamado **[Descarga Melodies FREE RiLAXapp ](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=1080121677&mt=8)** que lo desarrollé con Cocos 2D Objective-C versión 3.4.9 en Xcode versión 7.2.1, deberás realizar lo que indico en los siguientes pasos sin utilizar SpriteBuilder:
 
+
+Antes que nada, debes iniciar en TAPPX:
+
+Es importante para ingresar a TAPPX tener tu App activo en App Stone, ello porque se necesita un enlace y obtener tu Key de TAPPX. Para ingresar a TAPPX debes hacer lo siguiente:
+1.	Ir a http://www.tappx.com/ 
+2.	En el Menú superior debes pinchar UNIRME AHORA
+3.	Aparecerá una página que explica que significa unirse a TAPPX, en el costado derecho debes completar todos los datos del formulario
+4.	Luego deberás ingresar en el formulario los datos de tu App para Android, iOS o Firefox. En el caso de Cocos2D Objective-C debes elegir iOS
+5.	Con lo anterior obtendrás tu Key de tu App, guárdalo en un lugar relacionado a tu App porque lo usarás más adelante
+
+
+
 ## Preparando el Proyecto de tu App:
 1.	Descarga el SDK de TAPPX en la siguiente página: 
 
@@ -135,7 +147,6 @@ e- Agrega las siguientes funciones en el archivo NombreFile.m:
 Si quieren ver lo que hice, descarguen mi App que es para relajarse y dormir bien llamado Melodies FREE RiLAXapp en:
 
 https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=1080121677&mt=8
-
 
 
 
